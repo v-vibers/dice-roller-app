@@ -8,7 +8,7 @@
 .dice-app h1 {
   font-size: 3rem;
   margin-bottom: 2rem;
-  color: #646cff;
+  color: #1e40af;
 }
 
 .controls {
@@ -43,7 +43,7 @@
 }
 
 .control-group select:hover {
-  border-color: #646cff;
+  border-color: #1e40af;
 }
 
 .control-group select:disabled {
@@ -62,7 +62,7 @@
   font-size: 1.2rem;
   font-weight: 600;
   font-family: inherit;
-  background: linear-gradient(135deg, #646cff, #535bf2);
+  background: linear-gradient(135deg, #1e40af, #1d4ed8);
   color: white;
   cursor: pointer;
   transition: all 0.3s;
@@ -70,9 +70,9 @@
 }
 
 .roll-button:hover:not(:disabled) {
-  background: linear-gradient(135deg, #535bf2, #646cff);
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(100, 108, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(30, 64, 175, 0.3);
 }
 
 .roll-button:disabled {
@@ -91,11 +91,11 @@
 }
 
 .current-roll {
-  background: rgba(100, 108, 255, 0.1);
+  background: rgba(30, 64, 175, 0.1);
   border-radius: 16px;
   padding: 2rem;
   margin: 2rem 0;
-  border: 1px solid rgba(100, 108, 255, 0.2);
+  border: 1px solid rgba(30, 64, 175, 0.2);
 }
 
 .dice-display {
@@ -136,12 +136,12 @@
 .roll-total {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #646cff;
+  color: #1e40af;
 }
 
 .total-value {
   font-size: 2rem;
-  color: #535bf2;
+  color: #1d4ed8;
 }
 
 .history-section {
@@ -160,7 +160,7 @@
 
 .history-header h2 {
   margin: 0;
-  color: #646cff;
+  color: #1e40af;
 }
 
 .clear-button {
@@ -209,8 +209,8 @@
 
 .history-die {
   font-size: 1.2rem;
-  background: rgba(100, 108, 255, 0.2);
-  color: #646cff;
+  background: rgba(30, 64, 175, 0.2);
+  color: #1e40af;
   border-radius: 6px;
   padding: 0.3rem 0.6rem;
   min-width: 30px;
@@ -220,7 +220,7 @@
 
 .history-total {
   font-weight: 600;
-  color: #646cff;
+  color: #1e40af;
   font-size: 1.1rem;
 }
 
